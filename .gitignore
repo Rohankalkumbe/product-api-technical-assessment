@@ -1,0 +1,16 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+*.dll
+*.pdb
+
+## Test results
+TestResults/
+
+## OS
+.DS_Store
+Thumbs.db
